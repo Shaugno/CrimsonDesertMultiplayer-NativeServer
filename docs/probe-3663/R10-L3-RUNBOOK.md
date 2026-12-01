@@ -1,8 +1,9 @@
 # R10 L3 runbook — first live test on 1.0.0.3732
 
-Prepared 2026-11-19 by Claude. **Nothing in this file has been run.** Every
-step that touches the game happens only with Shaugn present and after his
-explicit go-ahead in chat.
+Claude prepared the original runbook on November 19. The December 1 procedure
+uses a standalone 3732 depot and a disposable host save. Ask Shaugn separately
+before launching the host and the guest. A depot download or a completed
+Prepare step grants no launch approval.
 
 ## What this test asks
 
@@ -36,27 +37,57 @@ counts as startup; after it, as join.
 
 ## Before the sitting (Claude, with Shaugn's go-ahead)
 
-1. Confirm no `CrimsonDesert.exe` is running, Steam is open and signed in, and
-   the installed executable is still 3732:
+1. Wait for Steam to report completion of app 3321460, depot 3321461,
+   manifest 1669007755731719796. Copy that complete depot outside the Steam
+   library. Verify the copied files against the depot manifest and record the
+   result. Run every stage below from the checkout in the same PowerShell
+   session. Confirm both game processes are closed and that Steam is signed in.
+   Set both paths and check the standalone executable against the sealed receipt.
 
    ```powershell
-   (Get-FileHash 'D:\SteamLibrary\steamapps\common\Crimson Desert\bin64\CrimsonDesert.exe').Hash
+   $gameBin = 'D:\CDMP-Test\CrimsonDesert-3732\bin64'
+   $session = Join-Path $env:LOCALAPPDATA ('CDMP-R10-L3-' + (Get-Date -Format 'yyyyMMdd-HHmmss'))
+   $receiptPath = '.\build\r10\r10-l3-arming-receipt.json'
+   $seal = Get-Content -LiteralPath $receiptPath -Raw | ConvertFrom-Json
+   $exe = Get-Item -LiteralPath (Join-Path $gameBin 'CrimsonDesert.exe') -ErrorAction Stop
+   if ($exe.VersionInfo.FileVersion -ne '1.0.0.3732' -or
+       (Get-FileHash -LiteralPath $exe.FullName).Hash -ne $seal.executable_sha256) {
+       throw 'Standalone executable differs from the R10 receipt'
+   }
    ```
-2. Re-run the receipt check (all `True`) and the full suite if anything was
-   rebuilt.
-3. Prepare a fresh session. This takes and verifies the hashed save backups
-   outside OneDrive and freezes the guest sandbox. It launches nothing.
+2. Recheck the receipt, source manifest, ASI, runner and watchdog. Rebuilds
+   require fresh validation. The sealed launcher already accepts `-GameDir`
+   and passes that exact image to the desktop runner and watchdog. Supply
+   `-GameDir $gameBin` at every stage. The retail 3850 install is outside this test.
+3. The host opens the normal Windows save directory. Backward compatibility for
+   a save written by 3850 is unverified. Before the sitting, with both games
+   closed, make and verify a fresh SHA-256 backup of the current saves outside
+   OneDrive. Use the verified November 19 `host-backup` as the source of a new
+   disposable working copy. The seed and its digest are in the
+   [preparation record](port-evidence/r10/2026-12-01-separate-3732.json).
+
+   Steam synced this app's native save directory on December 1. Record its
+   per-game Steam Cloud setting and pause sync for Crimson Desert before
+   exposing the working copy. With Shaugn ready, verify the current backup
+   again. Under `%LOCALAPPDATA%`, move only `Pearl Abyss\CD\save` to a fresh
+   same-volume holding directory outside the save path, and move the verified
+   disposable tree into its place. Journal both absolute paths and their
+   manifests before the first move. If setup is interrupted, restore the
+   held original on exit using the recovery in step 10. Keep the rest of the
+   user profile intact. Prepare fresh host/guest backups and the guest sandbox
+   from the disposable tree.
 
    ```powershell
-   .\scripts\launch-2inst-3663.ps1 -Stage Prepare -SessionRoot "$env:LOCALAPPDATA\CDMP-R10-L3-<yyyyMMdd>-A1" -SessionKind L3
+   .\scripts\launch-2inst-3663.ps1 -Stage Prepare -GameDir $gameBin -SessionRoot $session -SessionKind L3
    ```
 
 ## The sitting (Shaugn present)
 
-4. **Host plan** (expires after two minutes, so open the runner right after):
+4. Get Shaugn's explicit approval for the host launch. Issue the two-minute
+   host plan after approval.
 
    ```powershell
-   .\scripts\launch-2inst-3663.ps1 -Stage Run -SessionRoot "$env:LOCALAPPDATA\CDMP-R10-L3-<yyyyMMdd>-A1" -ArmingReceipt .\build\r10\r10-l3-arming-receipt.json -LaunchRole host -SessionKind L3 -Present -DesktopLaunchPlan
+   .\scripts\launch-2inst-3663.ps1 -Stage Run -GameDir $gameBin -SessionRoot $session -ArmingReceipt $receiptPath -LaunchRole host -SessionKind L3 -Present -DesktopLaunchPlan
    ```
    Open `r5_host_desktop.exe` from the session folder on the desktop. It
    re-checks hashes and starts the host. One shared 14-minute watchdog starts
@@ -64,10 +95,11 @@ counts as startup; after it, as join.
 5. **Shaugn: press Load on the host immediately**, pick an identifiable slot,
    and stand still. Claude waits for `3663 v1 host world ready` in
    `cdmp.host.log` and checks the host log for `3663 milestone active (send)`.
-6. **Guest plan**, only with more than six minutes left on the watchdog:
+6. Get Shaugn's explicit approval for the guest. Issue its plan only with
+   more than six minutes left on the watchdog.
 
    ```powershell
-   .\scripts\launch-2inst-3663.ps1 -Stage Run -SessionRoot "$env:LOCALAPPDATA\CDMP-R10-L3-<yyyyMMdd>-A1" -ArmingReceipt .\build\r10\r10-l3-arming-receipt.json -LaunchRole guest -SessionKind L3 -Present -DesktopLaunchPlan
+   .\scripts\launch-2inst-3663.ps1 -Stage Run -GameDir $gameBin -SessionRoot $session -ArmingReceipt $receiptPath -LaunchRole guest -SessionKind L3 -Present -DesktopLaunchPlan
    ```
    Open `r5_guest_desktop.exe` from the session folder.
 7. Arrange HOST left, GUEST right. Claude takes the window report; Shaugn
@@ -100,6 +132,8 @@ Stop the trial and do not relaunch on: any crash or freeze, an activation
 error, a wrong executable hash, failed save verification, a missing window
 pair, the milestone refusing with a fault, or less than six minutes of
 watchdog reserve for the guest. Close the surviving copy from its menu.
+On an activation or anti-tamper error, record the displayed message, exit
+immediately and leave both copies closed. Do not select Retry.
 
 ## After the sitting (always, even after a crash)
 
@@ -108,15 +142,20 @@ watchdog reserve for the guest. Close the surviving copy from its menu.
    folder:
 
    ```powershell
-   .\scripts\launch-2inst-3663.ps1 -Stage Verify -SessionRoot "$env:LOCALAPPDATA\CDMP-R10-L3-<yyyyMMdd>-A1" -SessionKind L3
+   .\scripts\launch-2inst-3663.ps1 -Stage Verify -GameDir $gameBin -SessionRoot $session -SessionKind L3
    ```
    ```powershell
-   .\scripts\launch-2inst-3663.ps1 -Stage Finish -SessionRoot "$env:LOCALAPPDATA\CDMP-R10-L3-<yyyyMMdd>-A1" -SessionKind L3
+   .\scripts\launch-2inst-3663.ps1 -Stage Finish -GameDir $gameBin -SessionRoot $session -SessionKind L3
    ```
-10. Confirm the game folder has no `cdmp.asi`, `winmm.dll`, inis or lock, and
-    re-check saves with `tools/port3732/savecheck.ps1` against the session
-    manifest.
-11. Record the attempt in a new `port-evidence/r10/attempts.json`, decode the
+10. Check the standalone folder for leftover test files. Verify the disposable
+    tree against the session manifest and record host writes. With both
+    games closed, verify the held original against the fresh pre-launch
+    manifest. If the disposable tree is at the native path, move it into the
+    session archive. Move the held original back into the now-vacant native
+    path and verify it again. If a path or hash differs unexpectedly, preserve
+    both trees and resolve the discrepancy before restoring Steam Cloud.
+    Restore the prior per-game Cloud setting only after the original passes.
+11. Append the attempt to `port-evidence/r10/attempts.json`, decode the
     guest ring with `tools/port3663/r8_guest_trace.py`, write the result
     section in `HANDOFF-CURRENT.md`, and push. (R9 A3 was lost because this
     step was skipped.)

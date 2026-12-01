@@ -1,0 +1,72 @@
+{
+  "session": "CDMP-R10-L3-20261119-A1",
+  "closed_utc": "2026-12-01T21:46:38.8484762Z",
+  "method": "owner_authorized_archive_after_retail_build_changed",
+  "original_session_kind": "L3",
+  "stage_reached": "host desktop plan issued",
+  "launch_receipts": {
+    "host": false,
+    "guest": false
+  },
+  "watchdog_receipts": 0,
+  "launches_recorded": 0,
+  "budget_used": {
+    "startup": 0,
+    "join": 0
+  },
+  "retail_version_at_closeout": "1.0.0.3850",
+  "deployment_entries_preexisted": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\_to_delete\\R10-20261119-A1-mod-files",
+  "all_six_verified_absent_in_retail_bin64": true,
+  "archive_manifest_sha256": "C7A5FC4E305969D309444FF18F05DD772627C79BC2014B51998AF1DEED8E67A6",
+  "archived_files": [
+    {
+      "name": "cdmp.asi",
+      "bytes": 17749504,
+      "sha256": "B507B79D0A9BD7C0F531160FACD3F06D7256EBB83E58D266DF3B67A2FC9DABEC"
+    },
+    {
+      "name": "cdmp.pdb",
+      "bytes": 189009920,
+      "sha256": "37BB2573E809B4AA8AD77788487E7B996A125C77237316F58927580C30E2C5F2"
+    },
+    {
+      "name": "winmm.dll",
+      "bytes": 1198304,
+      "sha256": "031A3E5576D91DCE1E438D36B9A3D462C7334AB4791990A8FF1E3DDC0E132DAF"
+    },
+    {
+      "name": "cdmp.host.ini",
+      "bytes": 380,
+      "sha256": "BE3350F2BD2C9EEF41BF045F100E57EDE88C4F9A221B5C8265307F19B2602156"
+    },
+    {
+      "name": "cdmp.guest.ini",
+      "bytes": 382,
+      "sha256": "D3350B3BDFB0BA1E7B2EA154A7541ED2CCC179385D29FD72446286E873B548D8"
+    },
+    {
+      "name": "cdmp.r4-test-lock",
+      "bytes": 64,
+      "sha256": "0FEFAC250C3A845BCD044F097F7E350FDA3F15BEEDCCA279589CA88FB1ECA4EA"
+    }
+  ],
+  "save_manifest_sha256": "051841A75E5BC94DD118EFBC0552A2629E85BE4000A9DCDD02B6C90E7EFEFAA7",
+  "checks": {
+    "host-backup": "manifest files 23: unchanged 23, changed 0, missing 0, extra 0",
+    "guest-backup": "manifest files 23: unchanged 23, changed 0, missing 0, extra 0",
+    "guest-sandbox": "manifest files 23: unchanged 23, changed 0, missing 0, extra 0",
+    "current": "manifest files 23: unchanged 23, changed 0, missing 0, extra 0"
+  },
+  "local_finish_receipt": "%LOCALAPPDATA%\\CDMP-R10-L3-20261119-A1\\finish.json",
+  "local_finish_sha256": "E728EC7D31C355A505924F2E922AD84BAAE7A5AA3CDC6E5B4E539E958CFA466D",
+  "closeout_note": "Executable version gate prevents historical Finish on retail 3850; equivalent file and save verification performed during archival.",
+  "activation_files_accessed": false
+}

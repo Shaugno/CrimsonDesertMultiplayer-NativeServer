@@ -1,6 +1,16 @@
 {
   "round": 10,
   "attempts": [],
+  "administrative_closeouts": [
+    {
+      "session": "CDMP-R10-L3-20261119-A1",
+      "result": "closed after verified archival of six deployed files",
+      "game_launches_recorded": 0,
+      "budget_used": { "startup": 0, "join": 0 },
+      "evidence": "2026-12-01-nov19-closeout.json"
+    }
+  ],
+  "standalone_preparation": "2026-12-01-separate-3732.json",
   "preflight_checks": [
     {
       "checked_at": "2026-12-01T08:25:23-05:00",

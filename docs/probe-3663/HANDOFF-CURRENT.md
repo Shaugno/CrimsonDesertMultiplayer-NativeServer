@@ -1,3 +1,31 @@
+# December 1, 2026 · R10 standalone 3732 preparation
+
+The November 19 host plan expired without a launch receipt. Its six deployed files
+were moved to `D:\SteamLibrary\steamapps\common\_to_delete\R10-20261119-A1-mod-files`.
+Each archived SHA-256 matches the deployment. The original retail folder was checked
+for all six names. The host backup, guest backup, guest sandbox and current saves
+each matched all 23 entries of the November 19 manifest. The historical session
+has a local finish receipt. Startup and join attempts used for this closeout are
+both zero. [Closeout evidence](port-evidence/r10/2026-12-01-nov19-closeout.json)
+
+Steam accepted the 3732 download at 4:50 PM Eastern. Its manifest specifies
+115,052,608,848 bytes to download and 152,140,307,403 bytes expanded. The older
+2976 console download was preserved under its own name. The destination for the
+complete 3732 depot is `D:\CDMP-Test\CrimsonDesert-3732`. At this checkpoint,
+download completion and standalone verification are pending. The original arming
+receipt, its 719 source hashes, ASI, runner and watchdog were verified.
+[Preparation record](port-evidence/r10/2026-12-01-separate-3732.json)
+
+The host opens the native save path. The current saves and the November 19 host
+snapshot have identical contents. Separate verified copies are in
+`%LOCALAPPDATA%\CDMP-R10-SaveBackups\20261201-164834`. Use a disposable copy of
+the historical snapshot for the host and preserve the current tree. Steam Cloud
+synced these saves today. The runbook includes pausing per-game sync, restoring
+the original tree by hash and asking before each launch. L3 has not started.
+[R10 runbook](R10-L3-RUNBOOK.md)
+
+---
+
 # R10 L3 preflight stopped on December 1, 2026
 
 The installed Crimson Desert executable reports **1.0.0.3850**. Its SHA-256 differs from the R10 arming receipt for **1.0.0.3732**. Steam was running with a signed-in user and the game was closed. The check stopped before Prepare and consumed zero startup and join attempts. Both full hashes are in the [R10 attempt ledger](port-evidence/r10/attempts.json).

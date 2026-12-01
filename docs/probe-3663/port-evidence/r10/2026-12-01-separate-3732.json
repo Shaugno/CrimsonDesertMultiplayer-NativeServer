@@ -1,0 +1,62 @@
+{
+  "round": 10,
+  "checked_utc": "2026-12-01T21:52:45.524255+00:00",
+  "status": "Steam download in progress",
+  "app": 3321460,
+  "depot": 3321461,
+  "manifest": "1669007755731719796",
+  "steam_build": 26776744,
+  "steam_console_command": "download_depot 3321460 3321461 1669007755731719796",
+  "submitted_by": "Codex using Computer Use at the owner\u2019s request",
+  "steam_console_started_et": "2026-12-01T16:50:40-05:00",
+  "manifest_metadata": {
+    "compressed_bytes": 115052608848,
+    "expanded_bytes": 152140307403,
+    "entries": 290,
+    "regular_files": 289,
+    "chunks": 150994,
+    "cached_manifest_sha256": "728DE4CA0E05977FC8074D23D302FC888B3D74ED6AD5C7164CCCC73E72BED81F",
+    "local_source": "C:\\Program Files (x86)\\Steam\\depotcache\\3321461_1669007755731719796.manifest",
+    "historical_steam_appinfo": "https://steamraw.com/app/3321460/",
+    "steam_manifest_history": "https://steamdb.info/depot/3321461/history/"
+  },
+  "before_download_free_bytes": {
+    "C": 1488708530176,
+    "D": 434365743104
+  },
+  "steam_content_source": "C:\\Program Files (x86)\\Steam\\steamapps\\content\\app_3321460\\depot_3321461",
+  "standalone_destination": "D:\\CDMP-Test\\CrimsonDesert-3732",
+  "previous_console_download_preserved": {
+    "sibling_directory": "depot_3321461-2976-8201393788450828800",
+    "exe_version": "1.0.0.2976",
+    "exe_sha256": "57DA440D72F4DB974F25FEF047CF84C4DADD999A88CB2A3C5AF4C9BD67FDE1E7"
+  },
+  "arming": {
+    "source_files_verified": 719,
+    "source_mismatches": 0,
+    "receipt_asi_runner_watchdog_match": true,
+    "expected_exe_version": "1.0.0.3732",
+    "expected_exe_sha256": "DFCF5C507D09AA0E09CF9766DB866FD1E7CF513B9DD7FDC72A8F121BA2D9A9D5"
+  },
+  "standalone_verification": null,
+  "save_backup": {
+    "verified_utc": "2026-12-01T21:48:35.245318+00:00",
+    "backup_root": "%LOCALAPPDATA%\\CDMP-R10-SaveBackups\\20261201-164834",
+    "current_files": 23,
+    "current_bytes": 12248172,
+    "current_manifest_sha256": "EC76D16F7B52EAD4CB471C7E944BC4254676EA2820F764F3BCC7BEC594506E77",
+    "seed_files": 23,
+    "seed_manifest_sha256": "EC76D16F7B52EAD4CB471C7E944BC4254676EA2820F764F3BCC7BEC594506E77",
+    "nov19_original_manifest_sha256": "051841A75E5BC94DD118EFBC0552A2629E85BE4000A9DCDD02B6C90E7EFEFAA7",
+    "same_content": true,
+    "host_seed_origin": "CDMP-R10-L3-20261119-A1/host-backup",
+    "real_save_folder_swapped": false
+  },
+  "cloud_sync_observed_et": "2026-12-01T16:34:38-05:00",
+  "saved_content_from_3850_verified_loadable_on_3732": null,
+  "save_choice": "A throwaway copy of the host-backup made November 19 before build 3850. The original save directory stays held during a run, with per-game cloud sync paused and a fresh manifest. Restore and verify the original before resuming cloud sync.",
+  "launches": 0,
+  "startup_used": 0,
+  "join_used": 0,
+  "activation_files_accessed": false
+}
