@@ -1,3 +1,11 @@
+# R10 L3 preflight stopped on December 1, 2026
+
+The installed Crimson Desert executable reports **1.0.0.3850**. Its SHA-256 differs from the R10 arming receipt for **1.0.0.3732**. Steam was running with a signed-in user and the game was closed. The check stopped before Prepare and consumed zero startup and join attempts. Both full hashes are in the [R10 attempt ledger](port-evidence/r10/attempts.json).
+
+Verify and Finish both returned `Executable drift: rematch before launch` for the intended session. No session directory or save manifest was created. The game folder already contained `cdmp.asi`, `cdmp.pdb`, `winmm.dll`, `cdmp.host.ini`, `cdmp.guest.ini` and `cdmp.r4-test-lock`. All six remained in place. L3 did not run.
+
+---
+
 # R9 Step 5 package — live diagnostic pending
 
 The R9 plan is stored on `gpt/3663-port`. Offline Steps 1–3 are

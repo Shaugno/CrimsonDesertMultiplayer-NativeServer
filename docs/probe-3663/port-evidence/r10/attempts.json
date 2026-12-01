@@ -1,0 +1,38 @@
+{
+  "round": 10,
+  "attempts": [],
+  "preflight_checks": [
+    {
+      "checked_at": "2026-12-01T08:25:23-05:00",
+      "test": "L3",
+      "result": "stopped_before_prepare",
+      "reason": "Installed executable differs from the sealed R10 build",
+      "required": {
+        "version": "1.0.0.3732",
+        "sha256": "DFCF5C507D09AA0E09CF9766DB866FD1E7CF513B9DD7FDC72A8F121BA2D9A9D5"
+      },
+      "installed": {
+        "version": "1.0.0.3850",
+        "sha256": "08D72C2B1A7C938C50FF17B328B7F6719CCF84CEFD58C67AE8D0E68676A4F954"
+      },
+      "steam_client_running": true,
+      "steam_active_user_present": true,
+      "steam_active_pid_matches_client": true,
+      "game_processes": 0,
+      "launches": 0,
+      "budget_used_this_check": { "startup": 0, "join": 0 },
+      "session_created": false,
+      "verify": "Executable drift: rematch before launch",
+      "finish": "Executable drift: rematch before launch",
+      "save_manifest_created": false,
+      "existing_files_in_bin64": [
+        "cdmp.asi",
+        "cdmp.guest.ini",
+        "cdmp.host.ini",
+        "cdmp.pdb",
+        "cdmp.r4-test-lock",
+        "winmm.dll"
+      ]
+    }
+  ]
+}
