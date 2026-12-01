@@ -35,6 +35,44 @@
         "join": 2
       },
       "evidence": "2026-12-01-l3-a1.json"
+    },
+    {
+      "session": "CDMP-R10-L3-20261201-A2",
+      "test": "L3",
+      "status": "closed",
+      "classification": "startup",
+      "stop_reason": "The selected save required Charting the Unknown. The host displayed an uninstalled add-on message in the Load menu.",
+      "slot_selected": "Auto Save 2026-11-18 16:18",
+      "second_save_attempted": false,
+      "host_launch_approved": true,
+      "host_launch_utc": "2026-12-01T22:25:32.7565060Z",
+      "host_executable": "D:\\CDMP-Test\\CrimsonDesert-3732\\bin64\\CrimsonDesert.exe",
+      "host_pid": 20208,
+      "watchdog_deadline_utc": "2026-12-01T22:39:32.7510452Z",
+      "guest_launch_approved": false,
+      "guest_launched": false,
+      "prepared_save_manifest_sha256": "051841A75E5BC94DD118EFBC0552A2629E85BE4000A9DCDD02B6C90E7EFEFAA7",
+      "original_save_recovery_journal": "%LOCALAPPDATA%\\CDMP-R10-SaveBackups\\20261201-164834\\trial-A2\\preservation.json",
+      "install_evidence": "2026-12-01-separate-3732.json",
+      "guest_native_login": false,
+      "host_exit_state": "exited",
+      "host_exit_code": 0,
+      "host_reached_title": true,
+      "host_ready_before_guest_cutoff": false,
+      "l3_passed": false,
+      "verify": "passed",
+      "finish": "passed",
+      "original_saves_verified": 23,
+      "steam_cloud_restored": true,
+      "budget_used": {
+        "startup": 1,
+        "join": 0
+      },
+      "remaining": {
+        "startup": 1,
+        "join": 2
+      },
+      "evidence": "2026-12-01-l3-a2.json"
     }
   ],
   "administrative_closeouts": [

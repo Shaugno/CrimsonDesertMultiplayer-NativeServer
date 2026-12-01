@@ -31,8 +31,10 @@ The receipt is invalidated by any change to `src/`, `tests/`, `scripts/`,
 code changes.
 
 **Budgets.** R9 used two of five startup attempts and one of three joins.
-R10 A1 on December 1 used one additional startup attempt. That leaves
-**two startup attempts and two joins** as of A1. Consult the
+R10 A1 and A2 on December 1 each used one startup attempt. That leaves
+**one startup attempt and two joins** as of A2. The November 18 16:18
+autosave requires **Charting the Unknown**, which the standalone host
+reported missing on its Load screen. Consult the
 [attempt ledger](port-evidence/r10/attempts.json) before a later sitting.
 A run ending before native guest login counts as startup. A run reaching
 native guest login counts as a join.

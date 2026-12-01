@@ -1,3 +1,31 @@
+# December 1, 2026 · R10 A2 stopped on missing Charting the Unknown
+
+The standalone 3732 host opened the Load screen. The highlighted November 18,
+2026, 16:18 autosave for *The Sage of the Desert*, at *Path that Connects to
+House of Healing*, displayed **“Unable to load due to uninstalled add-on.”**
+The game named **Charting the Unknown**. The save never entered the world.
+The screen establishes a missing dependency. Save-format compatibility remains
+untested. No second slot was tried and the guest never launched.
+
+The host exited with code 0 at 5:30:33 PM Eastern. Verify and Finish both
+passed. The six test files were removed from the standalone install. All 23
+disposable save files matched the session manifest. The original save
+directory was put back and all 23 original files matched their fresh backup
+after per-game Steam Cloud was restored. A2 used one startup attempt and zero
+joins. **One startup attempt and two joins remain.**
+[A2 evidence](port-evidence/r10/2026-12-01-l3-a2.json) · [Attempt ledger](port-evidence/r10/attempts.json)
+
+### Recorded before A2
+
+Shaugn authorized one host launch from the verified standalone 3732 copy.
+Can the host load one user-selected disposable November 19 save and report
+native world readiness? Watch for the host world-ready line and milestone
+initialization. Shaugn selects Load and the slot. Stop on a save version
+message, load error, hang, crash or activation error. A second slot is outside
+the test. Guest launch requires separate approval, native readiness within
+six minutes of host launch, and the shared fourteen-minute watchdog.
+The fresh original backup and disposable copy both matched all 23 files.
+
 # December 1, 2026 · R10 standalone 3732 host reached title
 
 The approved host started from the standalone 3732 copy at **5:05:04 PM

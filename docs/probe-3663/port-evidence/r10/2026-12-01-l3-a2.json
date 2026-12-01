@@ -1,0 +1,114 @@
+{
+  "id": "CDMP-R10-L3-20261201-A2",
+  "type": "L3 retry",
+  "host_launch_utc": "2026-12-01T22:25:32.7565060Z",
+  "host_pid": 20208,
+  "verified_process_image": "D:\\CDMP-Test\\CrimsonDesert-3732\\bin64\\CrimsonDesert.exe",
+  "exe_version": "1.0.0.3732",
+  "host_milestone_active": true,
+  "host_world_ready_in_full_log": false,
+  "host_first_world_ready_et": null,
+  "guest_plan_cutoff_et": "2026-12-01T17:31:32.7510452-05:00",
+  "title_observed": true,
+  "host_ready_before_guest_cutoff": false,
+  "stop_reason": "The selected save required Charting the Unknown. The host displayed an uninstalled add-on message in the Load menu.",
+  "save_selected": {
+    "type": "Auto Save",
+    "displayed_timestamp": "11/18/2026 16:18",
+    "quest": "The Sage of the Desert",
+    "objective": "Path that Connects to House of Healing",
+    "required_add_on": "Charting the Unknown",
+    "message": "Unable to load due to uninstalled add-on.",
+    "evidence": "Owner reported an error. Operator verified the message and save details in the host Load menu."
+  },
+  "save_load_verified": false,
+  "second_save_attempted": false,
+  "guest_approved": false,
+  "guest_launched": false,
+  "guest_native_login": false,
+  "join_attempted": false,
+  "l3_passed": false,
+  "join_movement_reconnect_host_reload": "untested",
+  "observed_activation_error": false,
+  "observed_freeze": false,
+  "observed_crash": false,
+  "close_request": "Operator requested a normal close with Alt+F4 on the Load screen. The controller reported an exit before the watchdog deadline.",
+  "cloud_client_log": {
+    "at_game_exit": "17:30:35 ET, Sync Disabled",
+    "after_original_restoration": "17:31:00 ET, Eval complete"
+  },
+  "watchdog": {
+    "state": "exited",
+    "game_pid": 20208,
+    "game_start_filetime": "134406375327510452",
+    "game_image": "D:\\CDMP-Test\\CrimsonDesert-3732\\bin64\\CrimsonDesert.exe",
+    "controller_pid": 50596,
+    "controller_start_filetime": "134406375321072899",
+    "deadline_utc": "2026-12-01T22:39:32.7510452Z",
+    "max_game_age_seconds": 840,
+    "helper_sha256": "A2F205ACA96A00FD62C51338D702281CF33D4E986CB6CE0680C5B11137A5040A",
+    "backend": "desktop-app",
+    "game_exit_code": 0,
+    "ended_utc": "2026-12-01T22:30:33.5856766Z"
+  },
+  "verify_and_finish": {
+    "verify_process_exit": 0,
+    "finish_process_exit": 0,
+    "disposable_save_manifest_unchanged": true,
+    "test_backups_verified": true,
+    "standalone_mods_removed": true
+  },
+  "original_saves": {
+    "source_directory_identity_restored": true,
+    "verified_files": 23,
+    "fresh_backup_sha256_manifest": "EC76D16F7B52EAD4CB471C7E944BC4254676EA2820F764F3BCC7BEC594506E77",
+    "restored_and_verified_utc": "2026-12-01T22:30:51.652093+00:00",
+    "archived_working_tree": "%LOCALAPPDATA%\\CDMP-R10-SaveBackups\\20261201-164834\\trial-A2\\host-working-after"
+  },
+  "steam_cloud_restoration": {
+    "per_game_enabled": true,
+    "prior_enabled": true,
+    "restored_after_original_hash_check": true,
+    "view": "Steam game properties, General, per-game Cloud switch enabled",
+    "verified_utc": "2026-12-01T22:31:08Z",
+    "original_rechecked_after_cloud": "manifest files 23: unchanged 23, changed 0, missing 0, extra 0"
+  },
+  "startup_used": 1,
+  "join_used": 0,
+  "remaining": {
+    "startup": 1,
+    "join": 2
+  },
+  "local_session": "%LOCALAPPDATA%\\CDMP-R10-L3-20261201-A2",
+  "receipt_sha256": {
+    "launch-host.json": "768062D7CD3F337C37E23BE9FCC69394D0302E48ECC3CD198D1959AC66334203",
+    "watchdog-host.json": "A2F4A5768FB2D2F1B8F36338E38AE96C288FE604BEBAA03004D49AEB7D8DA655",
+    "session.json": "2BE5E83145657FDAC904D5A1F9E5CECF0600C2B3C291051D24B8262F019B30C2",
+    "deployment.json": "4F2AA3C994487173E18C6A2763C733BFF6E8EC712E838E894A3B0B30C105FBB3",
+    "verification.json": "871557853FD5EE353D84811F3C0F7BBC97F0E3B4ADD4595C4FC6281515E36F8E",
+    "finish.json": "0BA1A6BDDCE53E1077196FC5B45B723138B53EE8B7DEF4CA8AFD67141A2AF1AE"
+  },
+  "evidence_files": [
+    {
+      "name": "cdmp.host.log",
+      "bytes": 77945,
+      "sha256": "081B5D462449683ABFA988695390E203F165765EAADAAE3E755AA4F7BC5B393B"
+    },
+    {
+      "name": "host-crash-20208.log",
+      "bytes": 65536,
+      "sha256": "5512774CE600B623CAE8549831E5953084B99162950D8ABF636A9E7A4638FD30"
+    },
+    {
+      "name": "host-packets-20208.bin",
+      "bytes": 2097176,
+      "sha256": "D0107649B31A98F4B232A86DCA76C4A07669693274990159C82E9D50CFF223F4"
+    }
+  ],
+  "disposable_tree_delta": {
+    "unchanged": 23,
+    "changed": [],
+    "missing": [],
+    "extra": []
+  }
+}
