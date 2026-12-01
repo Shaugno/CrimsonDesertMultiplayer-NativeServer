@@ -41,6 +41,7 @@
         5001841
       ]
     },
+    "disposable_seed_check": "The November 19 backup contains 10 binary lobby.save/save.save pairs, initialize_input.save, the Cloud marker and an engine-options XML file. The text metadata contains no add-on list. No per-slot dependency index was documented in the checkout.",
     "assessment": "The selected save named one expansion. Steam mounted just the base and that expansion before the save and on build 3732. A successful same-save load remains unverified."
   },
   "destination": "D:\\CDMP-Test\\CrimsonDesert-3732",
