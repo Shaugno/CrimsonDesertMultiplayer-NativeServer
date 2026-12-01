@@ -1,0 +1,52 @@
+{
+  "round": 10,
+  "recorded_on": "2026-12-01",
+  "purpose": "Supply the dependency identified by the A2 disposable autosave.",
+  "status": "Awaiting the owner's Steam console download",
+  "app": 3321460,
+  "base_depot": 3321461,
+  "base_manifest": "1669007755731719796",
+  "steam_build": 26776744,
+  "exe_version": "1.0.0.3732",
+  "dlc_name": "Charting the Unknown",
+  "dlc_app": 5001840,
+  "dlc_depot": 5001841,
+  "dlc_manifest": "740133775573207903",
+  "steam_console_command": "download_depot 3321460 5001841 740133775573207903",
+  "manifest_pair_evidence": {
+    "source": "Steam logs/content_log.txt",
+    "local_time": "2026-11-19 05:09:47",
+    "record": "AppID 3321460 finished update, 2 mounted depots (BuildID 26776744) : 3321461 (1669007755731719796),5001841 (740133775573207903),"
+  },
+  "entitlement": {
+    "source": "Signed-in Steam client, Crimson Desert Enhanced > Properties > DLC",
+    "listed_name": "Crimson Desert Enhanced: Charting the Unknown",
+    "added_on": "2026-11-01",
+    "total_dlc_listed": 1,
+    "store": "https://store.steampowered.com/app/5001840/"
+  },
+  "save_dependencies": {
+    "source": "2026-12-01-l3-a2.json",
+    "slot": "Auto Save, 11/18/2026 16:18",
+    "quest": "The Sage of the Desert",
+    "objective": "Path that Connects to House of Healing",
+    "named_missing": [
+      "Charting the Unknown"
+    ],
+    "depots_mounted_before_save": {
+      "local_time": "2026-11-13 05:56:59",
+      "steam_build": 26636972,
+      "depot_ids": [
+        3321461,
+        5001841
+      ]
+    },
+    "assessment": "The selected save named one expansion. Steam mounted just the base and that expansion before the save and on build 3732. A successful same-save load remains unverified."
+  },
+  "destination": "D:\\CDMP-Test\\CrimsonDesert-3732",
+  "download_verified": false,
+  "standalone_dlc_verified": false,
+  "game_launches": 0,
+  "startup_used": 0,
+  "join_used": 0
+}

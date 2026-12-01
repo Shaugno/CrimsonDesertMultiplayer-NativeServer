@@ -1,9 +1,22 @@
 {
   "round": 10,
+  "budget_resets": [
+    {
+      "approved_on": "2026-12-01",
+      "effective_after": "CDMP-R10-L3-20261201-A2",
+      "authorized_by": "owner",
+      "previous_remaining": { "startup": 1, "join": 2 },
+      "remaining": { "startup": 3, "join": 2 },
+      "reason": "Owner approved a fresh budget after two host setup problems."
+    }
+  ],
   "attempts": [
     {
       "session": "CDMP-R10-L3-20261201-A1",
       "test": "L3",
+      "outcome_category": "setup_problem",
+      "mod_failure": false,
+      "setup_issue": "First-launch shader compilation. The host had not reached the world by the guest launch cutoff.",
       "status": "closed",
       "classification": "startup",
       "host_launch_approved": true,
@@ -39,6 +52,9 @@
     {
       "session": "CDMP-R10-L3-20261201-A2",
       "test": "L3",
+      "outcome_category": "setup_problem",
+      "mod_failure": false,
+      "setup_issue": "The selected save requires the missing Charting the Unknown add-on.",
       "status": "closed",
       "classification": "startup",
       "stop_reason": "The selected save required Charting the Unknown. The host displayed an uninstalled add-on message in the Load menu.",

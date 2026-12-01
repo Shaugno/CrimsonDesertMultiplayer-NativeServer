@@ -1,3 +1,19 @@
+# December 1, 2026 · R10 budget reset after A2
+
+Shaugn approved **three startup attempts and two joins** after A2. Both earlier
+attempts stopped during host setup. A1 compiled shaders and missed the guest
+launch cutoff. A2 identified a missing add-on required by the selected save.
+Each used one startup attempt under the prior budget. The next launch requires
+Shaugn’s approval after the standalone 3732 add-on check.
+[Attempt ledger](port-evidence/r10/attempts.json)
+
+The selected 16:18 autosave named **Charting the Unknown**. Steam lists it in
+the account's DLC. Its November 19 build record pairs base manifest
+`1669007755731719796` with DLC depot `5001841`, manifest `740133775573207903`.
+Steam had mounted only the base and this expansion when the save was made.
+The owner will submit the console download. File verification and a same-save
+load are pending. [DLC evidence](port-evidence/r10/2026-12-01-charting-3732.json)
+
 # December 1, 2026 · R10 A2 stopped on missing Charting the Unknown
 
 The standalone 3732 host opened the Load screen. The highlighted November 18,
@@ -12,7 +28,7 @@ passed. The six test files were removed from the standalone install. All 23
 disposable save files matched the session manifest. The original save
 directory was put back and all 23 original files matched their fresh backup
 after per-game Steam Cloud was restored. A2 used one startup attempt and zero
-joins. **One startup attempt and two joins remain.**
+joins. One startup attempt and two joins remained at A2 closeout.
 [A2 evidence](port-evidence/r10/2026-12-01-l3-a2.json) · [Attempt ledger](port-evidence/r10/attempts.json)
 
 ### Recorded before A2

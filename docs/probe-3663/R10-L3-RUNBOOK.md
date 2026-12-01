@@ -30,9 +30,10 @@ The receipt is invalidated by any change to `src/`, `tests/`, `scripts/`,
 `tools/` or `CMakeLists.txt`. Docs may change. Re-seal with a new prefix if
 code changes.
 
-**Budgets.** R9 used two of five startup attempts and one of three joins.
-R10 A1 and A2 on December 1 each used one startup attempt. That leaves
-**one startup attempt and two joins** as of A2. The November 18 16:18
+**Budgets.** After R10 A2 on December 1, Shaugn approved a fresh budget of
+**three startup attempts and two joins**. A1 (first-launch shader compilation)
+and A2 (missing add-on) each used one startup attempt under the prior budget.
+Both are recorded as setup problems. The November 18 16:18
 autosave requires **Charting the Unknown**, which the standalone host
 reported missing on its Load screen. Consult the
 [attempt ledger](port-evidence/r10/attempts.json) before a later sitting.
@@ -44,7 +45,10 @@ native guest login counts as a join.
 1. Wait for Steam to report completion of app 3321460, depot 3321461,
    manifest 1669007755731719796. Copy that complete depot outside the Steam
    library. Verify the copied files against the depot manifest and record the
-   result. Run every stage below from the checkout in **Windows PowerShell
+   result. For the November 18 16:18 autosave, also verify expansion depot
+   `5001841` at manifest `740133775573207903` in the standalone copy.
+   See the [expansion receipt](port-evidence/r10/2026-12-01-charting-3732.json).
+   Run every stage below from the checkout in **Windows PowerShell
    5.1**. The sealed launcher compares a UTC timestamp string in the receipt.
    PowerShell 7.6.9 converts that field to a DateTime and refuses the receipt.
    Confirm both game processes are closed and that Steam is signed in.
