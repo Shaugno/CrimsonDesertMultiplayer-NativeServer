@@ -30,18 +30,22 @@ The receipt is invalidated by any change to `src/`, `tests/`, `scripts/`,
 `tools/` or `CMakeLists.txt`. Docs may change. Re-seal with a new prefix if
 code changes.
 
-**Budgets.** R9 actually used startup 2/5 and join 1/3 (A3 was a join, recorded
-2026-11-19). Unless Shaugn approves fresh R10 budgets, this sitting has
-**startup 3, join 2** left. A launch that ends before guest native login
-counts as startup; after it, as join.
+**Budgets.** R9 used two of five startup attempts and one of three joins.
+R10 A1 on December 1 used one additional startup attempt. That leaves
+**two startup attempts and two joins** as of A1. Consult the
+[attempt ledger](port-evidence/r10/attempts.json) before a later sitting.
+A run ending before native guest login counts as startup. A run reaching
+native guest login counts as a join.
 
 ## Before the sitting (Claude, with Shaugn's go-ahead)
 
 1. Wait for Steam to report completion of app 3321460, depot 3321461,
    manifest 1669007755731719796. Copy that complete depot outside the Steam
    library. Verify the copied files against the depot manifest and record the
-   result. Run every stage below from the checkout in the same PowerShell
-   session. Confirm both game processes are closed and that Steam is signed in.
+   result. Run every stage below from the checkout in **Windows PowerShell
+   5.1**. The sealed launcher compares a UTC timestamp string in the receipt.
+   PowerShell 7.6.9 converts that field to a DateTime and refuses the receipt.
+   Confirm both game processes are closed and that Steam is signed in.
    Set both paths and check the standalone executable against the sealed receipt.
 
    ```powershell
@@ -95,8 +99,9 @@ counts as startup; after it, as join.
 5. **Shaugn: press Load on the host immediately**, pick an identifiable slot,
    and stand still. Claude waits for `3663 v1 host world ready` in
    `cdmp.host.log` and checks the host log for `3663 milestone active (send)`.
-6. Get Shaugn's explicit approval for the guest. Issue its plan only with
-   more than six minutes left on the watchdog.
+6. Get Shaugn's explicit approval for the guest. The sealed launcher requires
+   the guest plan within six minutes of host start. Check that the shared
+   watchdog also has more than six minutes left when starting the guest.
 
    ```powershell
    .\scripts\launch-2inst-3663.ps1 -Stage Run -GameDir $gameBin -SessionRoot $session -ArmingReceipt $receiptPath -LaunchRole guest -SessionKind L3 -Present -DesktopLaunchPlan

@@ -1,0 +1,110 @@
+{
+  "id": "CDMP-R10-L3-20261201-A1",
+  "type": "L3 host startup",
+  "host_launch_utc": "2026-12-01T22:05:04.0593999Z",
+  "host_pid": 56636,
+  "verified_process_image": "D:\\CDMP-Test\\CrimsonDesert-3732\\bin64\\CrimsonDesert.exe",
+  "exe_version": "1.0.0.3732",
+  "title_version": "2.05.01",
+  "title_observed": true,
+  "shader_compilation_observed": true,
+  "host_milestone_active": true,
+  "host_native_world_ready_before_guest_cutoff": false,
+  "host_world_ready_in_full_log": false,
+  "observed_activation_error": false,
+  "observed_freeze": false,
+  "guest_plan_cutoff_et": "2026-12-01T17:11:04.0349806-05:00",
+  "stop_reason": "Host had not reached native world readiness by the six-minute guest plan cutoff.",
+  "guest_approved": false,
+  "guest_launched": false,
+  "join_attempted": false,
+  "l3_passed": false,
+  "save_load_verified": false,
+  "join_movement_reconnect_host_reload": "untested",
+  "watchdog": {
+    "state": "exited",
+    "game_pid": 56636,
+    "game_start_filetime": "134406363040349806",
+    "game_image": "D:\\CDMP-Test\\CrimsonDesert-3732\\bin64\\CrimsonDesert.exe",
+    "controller_pid": 45432,
+    "controller_start_filetime": "134406363018386406",
+    "deadline_utc": "2026-12-01T22:19:04.0349806Z",
+    "max_game_age_seconds": 840,
+    "helper_sha256": "A2F205ACA96A00FD62C51338D702281CF33D4E986CB6CE0680C5B11137A5040A",
+    "backend": "desktop-app",
+    "game_exit_code": 0,
+    "ended_utc": "2026-12-01T22:16:10.7684784Z"
+  },
+  "verify_and_finish": {
+    "verify_process_exit": 0,
+    "finish_process_exit": 0,
+    "disposable_save_manifest_unchanged": false,
+    "test_backups_verified": true,
+    "standalone_mods_removed": true
+  },
+  "original_saves": {
+    "verified_files": 23,
+    "source_directory_identity_restored": true,
+    "fresh_backup_sha256_manifest": "EC76D16F7B52EAD4CB471C7E944BC4254676EA2820F764F3BCC7BEC594506E77",
+    "restored_and_verified_utc": "2026-12-01T22:16:34.362927+00:00",
+    "archived_working_tree": "%LOCALAPPDATA%\\CDMP-R10-SaveBackups\\20261201-164834\\trial-A1\\host-working-after"
+  },
+  "steam_cloud_restoration": {
+    "per_game_enabled": true,
+    "prior_enabled": true,
+    "restored_after_original_hash_check": true,
+    "view": "Steam game properties, General, per-game Cloud switch enabled",
+    "verified_utc": "2026-12-01T22:17:18.1593804Z",
+    "original_rechecked_after_cloud": "manifest files 23: unchanged 23, changed 0, missing 0, extra 0"
+  },
+  "startup_used": 1,
+  "join_used": 0,
+  "remaining": {
+    "startup": 2,
+    "join": 2
+  },
+  "local_session": "%LOCALAPPDATA%\\CDMP-R10-L3-20261201-A1",
+  "receipt_sha256": {
+    "launch-host.json": "7F86E590B13F439F226D95D88E2EE91AB99F01B3CA613093736C472D8271D8CD",
+    "watchdog-host.json": "95DA586B2BE875189AD2755D177074D31BF881AC557206CB7699382E665290CC",
+    "session.json": "4707C39C62D716D661DCBD4BD6C91A1095C2C5E9E879168C0499DD6DB524BFB4",
+    "deployment.json": "3912857EB394299A7AB7407414B12944B0CB0B42DF8A7D5DCB70E6B75C21BE57",
+    "verification.json": "0F3969A2819D22EF29CCE2187A2A91469070B2293B99E96063746C948352716E",
+    "finish.json": "4AE6EF4B50068661B696FEB28BCD5F2FB4799C4897E3E3ECA2C7B17C0C9002E8"
+  },
+  "evidence_files": [
+    {
+      "name": "cdmp.host.log",
+      "bytes": 169841,
+      "sha256": "5A9770592C6C4EAE86ACCB2F9F1E0322201F5FBEEAA9AC34D875CEE4F767D39C"
+    },
+    {
+      "name": "host-crash-56636.log",
+      "bytes": 65536,
+      "sha256": "7CD4CEE4B9C05D5E40FD909BFC96C06F28A7C06F2CDAB741E5BF15BD191C291D"
+    },
+    {
+      "name": "host-packets-56636.bin",
+      "bytes": 2097176,
+      "sha256": "4D42C531B4DAA6959BC8745AE4CADC12117F866F5422C983D87A5CED5E434243"
+    }
+  ],
+  "disposable_tree_delta": {
+    "unchanged": 22,
+    "changed": [
+      "user_engine_option_save.xml"
+    ],
+    "missing": 0,
+    "extra": 0
+  },
+  "close_request": "Computer Use requested normal close from the title screen with Alt+F4; the controller recorded game_exit_code 0 before its deadline.",
+  "cloud_client_log": {
+    "at_game_exit": "17:16:14 ET, Sync Disabled",
+    "after_original_restoration": "17:16:56 ET, Eval complete"
+  },
+  "runtime": {
+    "launcher_engine": "Windows PowerShell 5.1",
+    "PowerShell7_preflight": "7.6.9 parsed the receipt UTC timestamp as DateTime and refused before deployment. Windows PowerShell 5.1 preserved the sealed timestamp string. No code or build checks changed."
+  },
+  "owner_close_confirmation": "Owner confirmed that the host was closed."
+}

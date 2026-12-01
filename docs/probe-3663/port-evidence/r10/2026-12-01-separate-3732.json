@@ -1,7 +1,7 @@
 {
   "round": 10,
   "checked_utc": "2026-12-01T21:52:45.524255+00:00",
-  "status": "Standalone verified; owner approved host and Prepare completed",
+  "status": "Standalone verified; first host trial closed and saves and Steam Cloud restored",
   "app": 3321460,
   "depot": 3321461,
   "manifest": "1669007755731719796",
@@ -71,8 +71,8 @@
   "cloud_sync_observed_et": "2026-12-01T16:34:38-05:00",
   "saved_content_from_3850_verified_loadable_on_3732": null,
   "save_choice": "A throwaway copy of the host-backup made November 19 before build 3850. The original save directory stays held during a run, with per-game cloud sync paused and a fresh manifest. Restore and verify the original before resuming cloud sync.",
-  "launches": 0,
-  "startup_used": 0,
+  "launches": 1,
+  "startup_used": 1,
   "join_used": 0,
   "activation_files_accessed": false,
   "prelaunch_cloud": {
@@ -108,5 +108,6 @@
     "original_and_working_directory_identities_verified": true,
     "save_journal": "%LOCALAPPDATA%\\CDMP-R10-SaveBackups\\20261201-164834\\trial-A1\\preservation.json",
     "preparation_recovery": "Initial journal update failed. The original was returned to its native path and verified before this retry. No game was running."
-  }
+  },
+  "live_outcome": "2026-12-01-l3-a1.json"
 }

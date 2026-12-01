@@ -1,12 +1,51 @@
 {
   "round": 10,
-  "attempts": [],
+  "attempts": [
+    {
+      "session": "CDMP-R10-L3-20261201-A1",
+      "test": "L3",
+      "status": "closed",
+      "classification": "startup",
+      "host_launch_approved": true,
+      "host_launch_utc": "2026-12-01T22:05:04.0593999Z",
+      "host_executable": "D:\\CDMP-Test\\CrimsonDesert-3732\\bin64\\CrimsonDesert.exe",
+      "host_pid": 56636,
+      "watchdog_deadline_utc": "2026-12-01T22:19:04.0349806Z",
+      "guest_launch_approved": false,
+      "guest_launched": false,
+      "prepared_save_manifest_sha256": "051841A75E5BC94DD118EFBC0552A2629E85BE4000A9DCDD02B6C90E7EFEFAA7",
+      "original_save_recovery_journal": "%LOCALAPPDATA%\\CDMP-R10-SaveBackups\\20261201-164834\\trial-A1\\preservation.json",
+      "install_evidence": "2026-12-01-separate-3732.json",
+      "stop_reason": "Host had not reached native world readiness by the six-minute guest plan cutoff.",
+      "host_reached_title": true,
+      "host_ready_before_guest_cutoff": false,
+      "host_exit_state": "exited",
+      "host_exit_code": 0,
+      "l3_passed": false,
+      "verify": "passed",
+      "finish": "passed",
+      "original_saves_verified": 23,
+      "steam_cloud_restored": true,
+      "budget_used": {
+        "startup": 1,
+        "join": 0
+      },
+      "remaining": {
+        "startup": 2,
+        "join": 2
+      },
+      "evidence": "2026-12-01-l3-a1.json"
+    }
+  ],
   "administrative_closeouts": [
     {
       "session": "CDMP-R10-L3-20261119-A1",
       "result": "closed after verified archival of six deployed files",
       "game_launches_recorded": 0,
-      "budget_used": { "startup": 0, "join": 0 },
+      "budget_used": {
+        "startup": 0,
+        "join": 0
+      },
       "evidence": "2026-12-01-nov19-closeout.json"
     }
   ],
@@ -30,7 +69,10 @@
       "steam_active_pid_matches_client": true,
       "game_processes": 0,
       "launches": 0,
-      "budget_used_this_check": { "startup": 0, "join": 0 },
+      "budget_used_this_check": {
+        "startup": 0,
+        "join": 0
+      },
       "session_created": false,
       "verify": "Executable drift: rematch before launch",
       "finish": "Executable drift: rematch before launch",

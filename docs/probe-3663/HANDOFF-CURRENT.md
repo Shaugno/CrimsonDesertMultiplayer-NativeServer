@@ -1,4 +1,21 @@
-# December 1, 2026 · R10 standalone 3732 preparation
+# December 1, 2026 · R10 standalone 3732 host reached title
+
+The approved host started from the standalone 3732 copy at **5:05:04 PM
+Eastern** and reached the title menu after compiling shaders. The host log
+confirmed milestone initialization. It never reported a loaded player.
+The six-minute guest launch cutoff passed at **5:11:04 PM**. No guest launched,
+and L3 remains untested. The host exited from the title screen with code
+**0** at **5:16:10 PM**, before its watchdog. No crash, freeze or activation
+error was observed. This used one startup attempt and zero joins. **Two
+startup and two join attempts remain.** [Attempt evidence](port-evidence/r10/2026-12-01-l3-a1.json)
+
+**Verify and Finish passed.** All six deployed files were removed from the
+standalone copy. The host changed only `user_engine_option_save.xml` in the
+disposable tree. The original save directory was restored by file identity,
+and all 23 files matched the pre-launch backup before and after Steam Cloud
+was turned back on. Steam also recorded that sync was disabled when the
+game exited. Loading either the historical test slot or a 3850-written save
+on 3732 remains unverified. [Attempt ledger](port-evidence/r10/attempts.json)
 
 The November 19 host plan expired without a launch receipt. Its six deployed files
 were moved to `D:\SteamLibrary\steamapps\common\_to_delete\R10-20261119-A1-mod-files`.
@@ -22,12 +39,11 @@ were verified.
 The host opens the native save path. The current saves and the November 19 host
 snapshot have identical contents. Separate verified copies are in
 `%LOCALAPPDATA%\CDMP-R10-SaveBackups\20261201-164834`. Use a disposable copy of
-the historical snapshot for the host and preserve the current tree. Steam Cloud
-was on for this game before the sitting. Its original setting resumes only after
-the original saves are back in place and pass their manifest check.
+the historical snapshot for each future host and preserve the current tree.
+The A1 disposable tree is archived under `trial-A1\host-working-after`.
 [R10 runbook](R10-L3-RUNBOOK.md)
 
-**L3 host authorization and test question.** Shaugn approved one standalone
+**Recorded before A1.** Shaugn approved one standalone
 host launch and a temporary pause of per-game Steam Cloud. Guest launch requires
 separate approval. First, does the host load the disposable slot and report
 native world readiness and milestone initialization? If the guest is approved,
