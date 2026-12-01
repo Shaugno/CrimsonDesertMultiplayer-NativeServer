@@ -11,18 +11,31 @@ both zero. [Closeout evidence](port-evidence/r10/2026-12-01-nov19-closeout.json)
 Steam accepted the 3732 download at 4:50 PM Eastern. Its manifest specifies
 115,052,608,848 bytes to download and 152,140,307,403 bytes expanded. The older
 2976 console download was preserved under its own name. The destination for the
-complete 3732 depot is `D:\CDMP-Test\CrimsonDesert-3732`. At this checkpoint,
-download completion and standalone verification are pending. The original arming
-receipt, its 719 source hashes, ASI, runner and watchdog were verified.
+complete 3732 depot is `D:\CDMP-Test\CrimsonDesert-3732`. The download
+completed at 4:56 PM Eastern. All 289 regular files passed Steam's content
+hashes in both locations. The standalone executable reports 1.0.0.3732 and
+its SHA-256 is `DFCF5C507D09AA0E09CF9766DB866FD1E7CF513B9DD7FDC72A8F121BA2D9A9D5`.
+The original arming receipt, its 719 source hashes, ASI, runner and watchdog
+were verified.
 [Preparation record](port-evidence/r10/2026-12-01-separate-3732.json)
 
 The host opens the native save path. The current saves and the November 19 host
 snapshot have identical contents. Separate verified copies are in
 `%LOCALAPPDATA%\CDMP-R10-SaveBackups\20261201-164834`. Use a disposable copy of
 the historical snapshot for the host and preserve the current tree. Steam Cloud
-synced these saves today. The runbook includes pausing per-game sync, restoring
-the original tree by hash and asking before each launch. L3 has not started.
+was on for this game before the sitting. Its original setting resumes only after
+the original saves are back in place and pass their manifest check.
 [R10 runbook](R10-L3-RUNBOOK.md)
+
+**L3 host authorization and test question.** Shaugn approved one standalone
+host launch and a temporary pause of per-game Steam Cloud. Guest launch requires
+separate approval. First, does the host load the disposable slot and report
+native world readiness and milestone initialization? If the guest is approved,
+does it receive its own preload acknowledgement and reach control? Use the shared
+14-minute watchdog. The launcher itself requires the guest plan within six
+minutes of host launch. Stop on any crash, freeze, activation error or failed
+save/hash check. Run Verify and Finish on the isolated game and restore the
+original save tree on every exit.
 
 ---
 
